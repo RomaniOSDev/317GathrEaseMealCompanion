@@ -1,0 +1,681 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 60;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		00464868E456BF8D0B6CBB0A /* MealPlan.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03D9764700464868E456BF8D /* MealPlan.swift */; };
+		114CED9DB1D2900A3EAFCAE5 /* TimerPreset.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C65E5C3114CED9DB1D2900A /* TimerPreset.swift */; };
+		13CEBEF2FB616D98ED6BC17A /* RecipeDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 229DA58F1B7926C1C47F2E91 /* RecipeDetailView.swift */; };
+		17D7EB3D48D19741043025A7 /* EmptyStateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 58E1B28AFF7C0A24EE1E7330 /* EmptyStateView.swift */; };
+		18293A4B5C6D7E8F901A2B3C /* StatsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0718293A4B5C6D7E8F901A2B /* StatsView.swift */; };
+		1B0A35F05B636DA46B5F1F50 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = D15BB6321F909579D040E0AC /* SceneDelegate.swift */; };
+		2B5F5E36BD16B2AA10249D7C /* SeedNotes.md in Resources */ = {isa = PBXBuildFile; fileRef = E914D75583C3EC9EF108E1DC /* SeedNotes.md */; };
+		37FB7A22BD8D79696BE6AC7A /* CookingHistoryEntry.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8DE97A937FB7A22BD8D7969 /* CookingHistoryEntry.swift */; };
+		3DB1C3B9CB678C4147661B6C /* AppLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37F9CDDD765A1D6BB87D8157 /* AppLink.swift */; };
+		3F63A94E139D3824D55AF056 /* Feedback.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1083476B1DCA1348132C1E69 /* Feedback.swift */; };
+		411FBD95445AF22420B73182 /* artChef.png in Resources */ = {isa = PBXBuildFile; fileRef = 2B4E5B2712EE9C0103183681 /* artChef.png */; };
+		4393B100C8C21F350DEBF95B /* bgKitchen.png in Resources */ = {isa = PBXBuildFile; fileRef = 1F987B9B9D7E451F8CA74661 /* bgKitchen.png */; };
+		46F605EC20864F09C1CDBC00 /* IngredientChip.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5C489C68F61E18EA03EBE57 /* IngredientChip.swift */; };
+		47297D3B0A15AB39329994CD /* TimerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3211F22E8981DFF313639DD8 /* TimerView.swift */; };
+		4BA414EB144923E56A9F136A /* bannerTimer.png in Resources */ = {isa = PBXBuildFile; fileRef = B0BDD08411A7C2C8CE5042D2 /* bannerTimer.png */; };
+		50904071A8C1093BE7E39B2B /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0253DD619E9B736EB18BBDEA /* SettingsView.swift */; };
+		51A01B7D7A17B64192CB300C /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 43C40F823C70488F03628690 /* MainTabView.swift */; };
+		597BFCF8DC426274F573939D /* MealPlannerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BDEED829597BFCF8DC426274 /* MealPlannerView.swift */; };
+		60D9F353DA283EA438BA4D13 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7EBED451AE87E39C0A2F9AFA /* AppDelegate.swift */; };
+		60FD7A800AE167D2D1DF914B /* ShakeEffect.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F5254C6F4016A80BECE1C47 /* ShakeEffect.swift */; };
+		69109BDDC12F85C793098AD0 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 7F171DD2C6CA76BEB03AB087 /* LaunchScreen.storyboard */; };
+		72D95571831E32FF18877914 /* KitchenViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0665B906CA6F2568E60DA38 /* KitchenViewModel.swift */; };
+		733058861514C2A6589EC635 /* KitchenBackground.swift in Sources */ = {isa = PBXBuildFile; fileRef = F545B999EFBF50EC81155890 /* KitchenBackground.swift */; };
+		7367D6028A924118BB3E7B37 /* AchievementBanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = DF928B7E6AAF2B799CD88B51 /* AchievementBanner.swift */; };
+		7B1D74E56AE03F629FABFB36 /* KitchenView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8B80443581D783885E1E802 /* KitchenView.swift */; };
+		7B7394F13530BBB930FE673E /* Recipe.swift in Sources */ = {isa = PBXBuildFile; fileRef = E262DF65852ADB14C680B12A /* Recipe.swift */; };
+		7CA56539BB0C55C87139197F /* IngredientScaler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 345149BE7CA56539BB0C55C8 /* IngredientScaler.swift */; };
+		91F6212838399317AC918091 /* CulinaryTimer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 19743E5E1A545C3266BC1816 /* CulinaryTimer.swift */; };
+		93E18D3404CC4C1A659167F6 /* BadgesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 73D809BBDB1DFAD190DA9685 /* BadgesView.swift */; };
+		9CD2E8B07FC0275295876FA9 /* GroceryItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1224B458C0410640519C9CD1 /* GroceryItem.swift */; };
+		9E205D2BA5E4D134F6613778 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 58F36D5CB2C5579932405D42 /* Assets.xcassets */; };
+		9F8EE4923383B47DDC68E37A /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74532F6FF85CF6EE42690F3F /* OnboardingView.swift */; };
+		A56C2D7E9574CDB4AD97F50D /* KitchenDockTabBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = A05BDDFAFCA6D2F9FB904C33 /* KitchenDockTabBar.swift */; };
+		B2C3D4E5F60718293A4B5C6D /* KeyboardDismiss.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F60718293A4B5C /* KeyboardDismiss.swift */; };
+		B49DDA54B9D1CBA567EBF138 /* CookingModeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 15D13EB9B49DDA54B9D1CBA5 /* CookingModeView.swift */; };
+		BBFD45B3E6D6662377353C0C /* ChecklistView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0672A4781BA2DA178D84C4BE /* ChecklistView.swift */; };
+		C0927FE0B7484E46633B641A /* RecipesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A8F7FA1AD5484C9E7F5AA10 /* RecipesView.swift */; };
+		C6CAE93A8F119C94D9C97C9C /* RecipeCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D50CF4FF118F7238013555A /* RecipeCard.swift */; };
+		C74026E75FDE488BC545D312 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C86D86E26877340C12150FB /* ContentView.swift */; };
+		D4E5F60718293A4B5C6D7E8F /* RecipeHeroImage.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3D4E5F60718293A4B5C6D7E /* RecipeHeroImage.swift */; };
+		EDD1B6AD55FD426D8DB4A8AF /* Achievement.swift in Sources */ = {isa = PBXBuildFile; fileRef = D28134C6E83285E2A8B62D77 /* Achievement.swift */; };
+		EEAC4CFBAC039493EACAAD55 /* IngredientSubstitutions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3183BA2FEEAC4CFBAC039493 /* IngredientSubstitutions.swift */; };
+		F4F80FF56AA827F973386DB7 /* AppDataStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47FF4231609E4CBA3B585A32 /* AppDataStore.swift */; };
+		F60718293A4B5C6D7E8F901A /* DayActivity.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5F60718293A4B5C6D7E8F90 /* DayActivity.swift */; };
+		F8C02222C2CD861D72971630 /* bannerRecipe.png in Resources */ = {isa = PBXBuildFile; fileRef = 9BFC8E0D3ED9664ABCF97B74 /* bannerRecipe.png */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		011CDCDFF47AC759807AA14E /* Pods-317GathrEaseMealCompanion.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-317GathrEaseMealCompanion.debug.xcconfig"; path = "Target Support Files/Pods-317GathrEaseMealCompanion/Pods-317GathrEaseMealCompanion.debug.xcconfig"; sourceTree = "<group>"; };
+		0253DD619E9B736EB18BBDEA /* SettingsView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		03D9764700464868E456BF8D /* MealPlan.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MealPlan.swift; sourceTree = "<group>"; };
+		0672A4781BA2DA178D84C4BE /* ChecklistView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ChecklistView.swift; sourceTree = "<group>"; };
+		0718293A4B5C6D7E8F901A2B /* StatsView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = StatsView.swift; sourceTree = "<group>"; };
+		0C65E5C3114CED9DB1D2900A /* TimerPreset.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = TimerPreset.swift; sourceTree = "<group>"; };
+		0C86D86E26877340C12150FB /* ContentView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		1083476B1DCA1348132C1E69 /* Feedback.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Feedback.swift; sourceTree = "<group>"; };
+		1224B458C0410640519C9CD1 /* GroceryItem.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = GroceryItem.swift; sourceTree = "<group>"; };
+		15D13EB9B49DDA54B9D1CBA5 /* CookingModeView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CookingModeView.swift; sourceTree = "<group>"; };
+		18977339D444CB15D1C75324 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS14.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		19743E5E1A545C3266BC1816 /* CulinaryTimer.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CulinaryTimer.swift; sourceTree = "<group>"; };
+		1F987B9B9D7E451F8CA74661 /* bgKitchen.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = bgKitchen.png; sourceTree = "<group>"; };
+		229DA58F1B7926C1C47F2E91 /* RecipeDetailView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = RecipeDetailView.swift; sourceTree = "<group>"; };
+		2B4E5B2712EE9C0103183681 /* artChef.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = artChef.png; sourceTree = "<group>"; };
+		3183BA2FEEAC4CFBAC039493 /* IngredientSubstitutions.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = IngredientSubstitutions.swift; sourceTree = "<group>"; };
+		3211F22E8981DFF313639DD8 /* TimerView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = TimerView.swift; sourceTree = "<group>"; };
+		345149BE7CA56539BB0C55C8 /* IngredientScaler.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = IngredientScaler.swift; sourceTree = "<group>"; };
+		37F9CDDD765A1D6BB87D8157 /* AppLink.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AppLink.swift; sourceTree = "<group>"; };
+		3D50CF4FF118F7238013555A /* RecipeCard.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = RecipeCard.swift; sourceTree = "<group>"; };
+		43C40F823C70488F03628690 /* MainTabView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		47FF4231609E4CBA3B585A32 /* AppDataStore.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AppDataStore.swift; sourceTree = "<group>"; };
+		58E1B28AFF7C0A24EE1E7330 /* EmptyStateView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = EmptyStateView.swift; sourceTree = "<group>"; };
+		58F36D5CB2C5579932405D42 /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		6C46AA57604ED39B44BE5F81 /* 317GathrEaseMealCompanion.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = 317GathrEaseMealCompanion.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		73D809BBDB1DFAD190DA9685 /* BadgesView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BadgesView.swift; sourceTree = "<group>"; };
+		74532F6FF85CF6EE42690F3F /* OnboardingView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		7A8F7FA1AD5484C9E7F5AA10 /* RecipesView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = RecipesView.swift; sourceTree = "<group>"; };
+		7EBED451AE87E39C0A2F9AFA /* AppDelegate.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		7F171DD2C6CA76BEB03AB087 /* LaunchScreen.storyboard */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = file.storyboard; path = LaunchScreen.storyboard; sourceTree = "<group>"; };
+		7F5254C6F4016A80BECE1C47 /* ShakeEffect.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ShakeEffect.swift; sourceTree = "<group>"; };
+		9BFC8E0D3ED9664ABCF97B74 /* bannerRecipe.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = bannerRecipe.png; sourceTree = "<group>"; };
+		A05BDDFAFCA6D2F9FB904C33 /* KitchenDockTabBar.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = KitchenDockTabBar.swift; sourceTree = "<group>"; };
+		A1B2C3D4E5F60718293A4B5C /* KeyboardDismiss.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = KeyboardDismiss.swift; sourceTree = "<group>"; };
+		B0665B906CA6F2568E60DA38 /* KitchenViewModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = KitchenViewModel.swift; sourceTree = "<group>"; };
+		B0BDD08411A7C2C8CE5042D2 /* bannerTimer.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = bannerTimer.png; sourceTree = "<group>"; };
+		BB35A735AD32E8E0F529EE2F /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		BDEED829597BFCF8DC426274 /* MealPlannerView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MealPlannerView.swift; sourceTree = "<group>"; };
+		C3D4E5F60718293A4B5C6D7E /* RecipeHeroImage.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = RecipeHeroImage.swift; sourceTree = "<group>"; };
+		D15BB6321F909579D040E0AC /* SceneDelegate.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		D28134C6E83285E2A8B62D77 /* Achievement.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Achievement.swift; sourceTree = "<group>"; };
+		D5C489C68F61E18EA03EBE57 /* IngredientChip.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = IngredientChip.swift; sourceTree = "<group>"; };
+		D8B80443581D783885E1E802 /* KitchenView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = KitchenView.swift; sourceTree = "<group>"; };
+		DF928B7E6AAF2B799CD88B51 /* AchievementBanner.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AchievementBanner.swift; sourceTree = "<group>"; };
+		E262DF65852ADB14C680B12A /* Recipe.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Recipe.swift; sourceTree = "<group>"; };
+		E5F60718293A4B5C6D7E8F90 /* DayActivity.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = DayActivity.swift; sourceTree = "<group>"; };
+		E8DE97A937FB7A22BD8D7969 /* CookingHistoryEntry.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CookingHistoryEntry.swift; sourceTree = "<group>"; };
+		E914D75583C3EC9EF108E1DC /* SeedNotes.md */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = net.daringfireball.markdown; path = SeedNotes.md; sourceTree = "<group>"; };
+		F04A6A6CABB9ED23DF960AF6 /* Pods-317GathrEaseMealCompanion.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-317GathrEaseMealCompanion.release.xcconfig"; path = "Target Support Files/Pods-317GathrEaseMealCompanion/Pods-317GathrEaseMealCompanion.release.xcconfig"; sourceTree = "<group>"; };
+		F545B999EFBF50EC81155890 /* KitchenBackground.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = KitchenBackground.swift; sourceTree = "<group>"; };
+		F88BA6EFA3A6BCD28B1E83A6 /* Pods_317GathrEaseMealCompanion.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_317GathrEaseMealCompanion.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		CB316A4D3327D5CFC18164F8 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		12E9D69DA400AC08A12FF86B /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				6C46AA57604ED39B44BE5F81 /* 317GathrEaseMealCompanion.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		14A16A9BB7D07FD4F0F06408 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				BDEED829597BFCF8DC426274 /* MealPlannerView.swift */,
+				15D13EB9B49DDA54B9D1CBA5 /* CookingModeView.swift */,
+				0718293A4B5C6D7E8F901A2B /* StatsView.swift */,
+				73D809BBDB1DFAD190DA9685 /* BadgesView.swift */,
+				0672A4781BA2DA178D84C4BE /* ChecklistView.swift */,
+				0C86D86E26877340C12150FB /* ContentView.swift */,
+				D8B80443581D783885E1E802 /* KitchenView.swift */,
+				43C40F823C70488F03628690 /* MainTabView.swift */,
+				74532F6FF85CF6EE42690F3F /* OnboardingView.swift */,
+				229DA58F1B7926C1C47F2E91 /* RecipeDetailView.swift */,
+				7A8F7FA1AD5484C9E7F5AA10 /* RecipesView.swift */,
+				0253DD619E9B736EB18BBDEA /* SettingsView.swift */,
+				3211F22E8981DFF313639DD8 /* TimerView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		18D7D3AA39806E615E690215 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				8F0426251607DF8B8922D596 /* iOS */,
+				F88BA6EFA3A6BCD28B1E83A6 /* Pods_317GathrEaseMealCompanion.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		351E227F05892CB6C1040F25 /* Assets.xcassets */ = {
+			isa = PBXGroup;
+			children = (
+				D51D107DCD756C7186EF6495 /* artChef.imageset */,
+				802B06A77C8A1B99DB172CC1 /* bannerRecipe.imageset */,
+				A9501B1F9A4FA01BE7C7D280 /* bannerTimer.imageset */,
+				AFDF5BCA291C98EF441261DB /* bgKitchen.imageset */,
+			);
+			path = Assets.xcassets;
+			sourceTree = "<group>";
+		};
+		4206CDD4472465A810C4C71A /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				F04A6A6CABB9ED23DF960AF6 /* Pods-317GathrEaseMealCompanion.release.xcconfig */,
+				011CDCDFF47AC759807AA14E /* Pods-317GathrEaseMealCompanion.debug.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		438AEF35ABA883A99503AE5B /* App */ = {
+			isa = PBXGroup;
+			children = (
+				7EBED451AE87E39C0A2F9AFA /* AppDelegate.swift */,
+				D15BB6321F909579D040E0AC /* SceneDelegate.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		6F08CF6D4F43F73F81E283B3 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				B0665B906CA6F2568E60DA38 /* KitchenViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		6F52A1B090F9C9F87BE2B221 /* 317GathrEaseMealCompanion */ = {
+			isa = PBXGroup;
+			children = (
+				438AEF35ABA883A99503AE5B /* App */,
+				77EA6496E22D6DD6EBF1F696 /* Components */,
+				E2B78DB45B4511400953D9FB /* Models */,
+				88147850F68E3F64F7B0E110 /* Services */,
+				AC41D0BF0DD2F848EB444BD6 /* Utilities */,
+				6F08CF6D4F43F73F81E283B3 /* ViewModels */,
+				14A16A9BB7D07FD4F0F06408 /* Views */,
+				BB35A735AD32E8E0F529EE2F /* Info.plist */,
+				58F36D5CB2C5579932405D42 /* Assets.xcassets */,
+				FB6B08A0D3EDEE9FA541A308 /* Base.lproj */,
+				351E227F05892CB6C1040F25 /* Assets.xcassets */,
+				95B4BF38340FA36326090717 /* Resources */,
+			);
+			path = 317GathrEaseMealCompanion;
+			sourceTree = "<group>";
+		};
+		77EA6496E22D6DD6EBF1F696 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				C3D4E5F60718293A4B5C6D7E /* RecipeHeroImage.swift */,
+				DF928B7E6AAF2B799CD88B51 /* AchievementBanner.swift */,
+				58E1B28AFF7C0A24EE1E7330 /* EmptyStateView.swift */,
+				D5C489C68F61E18EA03EBE57 /* IngredientChip.swift */,
+				A05BDDFAFCA6D2F9FB904C33 /* KitchenDockTabBar.swift */,
+				3D50CF4FF118F7238013555A /* RecipeCard.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		802B06A77C8A1B99DB172CC1 /* bannerRecipe.imageset */ = {
+			isa = PBXGroup;
+			children = (
+				9BFC8E0D3ED9664ABCF97B74 /* bannerRecipe.png */,
+			);
+			path = bannerRecipe.imageset;
+			sourceTree = "<group>";
+		};
+		83560D764C205BC764EF589B = {
+			isa = PBXGroup;
+			children = (
+				12E9D69DA400AC08A12FF86B /* Products */,
+				18D7D3AA39806E615E690215 /* Frameworks */,
+				6F52A1B090F9C9F87BE2B221 /* 317GathrEaseMealCompanion */,
+				4206CDD4472465A810C4C71A /* Pods */,
+			);
+			sourceTree = "<group>";
+		};
+		88147850F68E3F64F7B0E110 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				47FF4231609E4CBA3B585A32 /* AppDataStore.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		8F0426251607DF8B8922D596 /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				18977339D444CB15D1C75324 /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		95B4BF38340FA36326090717 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				E914D75583C3EC9EF108E1DC /* SeedNotes.md */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		A9501B1F9A4FA01BE7C7D280 /* bannerTimer.imageset */ = {
+			isa = PBXGroup;
+			children = (
+				B0BDD08411A7C2C8CE5042D2 /* bannerTimer.png */,
+			);
+			path = bannerTimer.imageset;
+			sourceTree = "<group>";
+		};
+		AC41D0BF0DD2F848EB444BD6 /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				3183BA2FEEAC4CFBAC039493 /* IngredientSubstitutions.swift */,
+				345149BE7CA56539BB0C55C8 /* IngredientScaler.swift */,
+				A1B2C3D4E5F60718293A4B5C /* KeyboardDismiss.swift */,
+				37F9CDDD765A1D6BB87D8157 /* AppLink.swift */,
+				1083476B1DCA1348132C1E69 /* Feedback.swift */,
+				F545B999EFBF50EC81155890 /* KitchenBackground.swift */,
+				7F5254C6F4016A80BECE1C47 /* ShakeEffect.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		AFDF5BCA291C98EF441261DB /* bgKitchen.imageset */ = {
+			isa = PBXGroup;
+			children = (
+				1F987B9B9D7E451F8CA74661 /* bgKitchen.png */,
+			);
+			path = bgKitchen.imageset;
+			sourceTree = "<group>";
+		};
+		D51D107DCD756C7186EF6495 /* artChef.imageset */ = {
+			isa = PBXGroup;
+			children = (
+				2B4E5B2712EE9C0103183681 /* artChef.png */,
+			);
+			path = artChef.imageset;
+			sourceTree = "<group>";
+		};
+		E2B78DB45B4511400953D9FB /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				0C65E5C3114CED9DB1D2900A /* TimerPreset.swift */,
+				03D9764700464868E456BF8D /* MealPlan.swift */,
+				E8DE97A937FB7A22BD8D7969 /* CookingHistoryEntry.swift */,
+				E5F60718293A4B5C6D7E8F90 /* DayActivity.swift */,
+				D28134C6E83285E2A8B62D77 /* Achievement.swift */,
+				19743E5E1A545C3266BC1816 /* CulinaryTimer.swift */,
+				1224B458C0410640519C9CD1 /* GroceryItem.swift */,
+				E262DF65852ADB14C680B12A /* Recipe.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		FB6B08A0D3EDEE9FA541A308 /* Base.lproj */ = {
+			isa = PBXGroup;
+			children = (
+				7F171DD2C6CA76BEB03AB087 /* LaunchScreen.storyboard */,
+			);
+			path = Base.lproj;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A99A05526A966153B95B91AD /* 317GathrEaseMealCompanion */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B0F789819B93A8923C40E05C /* Build configuration list for PBXNativeTarget "317GathrEaseMealCompanion" */;
+			buildPhases = (
+				987381FBAA8EADE914EC8B3F /* [CP] Check Pods Manifest.lock */,
+				9676163901F5BD9E7AFBF1FB /* Sources */,
+				CB316A4D3327D5CFC18164F8 /* Frameworks */,
+				AC2F1395681DFBF8A749FBC1 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = 317GathrEaseMealCompanion;
+			productName = 317GathrEaseMealCompanion;
+			productReference = 6C46AA57604ED39B44BE5F81 /* 317GathrEaseMealCompanion.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		F604391B7C49FF310149F292 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 2620;
+			};
+			buildConfigurationList = 2EF2E8B197026464EA4A12C6 /* Build configuration list for PBXProject "317GathrEaseMealCompanion" */;
+			compatibilityVersion = "Xcode 15.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 83560D764C205BC764EF589B;
+			productRefGroup = 12E9D69DA400AC08A12FF86B /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A99A05526A966153B95B91AD /* 317GathrEaseMealCompanion */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		AC2F1395681DFBF8A749FBC1 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9E205D2BA5E4D134F6613778 /* Assets.xcassets in Resources */,
+				69109BDDC12F85C793098AD0 /* LaunchScreen.storyboard in Resources */,
+				411FBD95445AF22420B73182 /* artChef.png in Resources */,
+				F8C02222C2CD861D72971630 /* bannerRecipe.png in Resources */,
+				4BA414EB144923E56A9F136A /* bannerTimer.png in Resources */,
+				4393B100C8C21F350DEBF95B /* bgKitchen.png in Resources */,
+				2B5F5E36BD16B2AA10249D7C /* SeedNotes.md in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		987381FBAA8EADE914EC8B3F /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-317GathrEaseMealCompanion-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		9676163901F5BD9E7AFBF1FB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				37FB7A22BD8D79696BE6AC7A /* CookingHistoryEntry.swift in Sources */,
+				00464868E456BF8D0B6CBB0A /* MealPlan.swift in Sources */,
+				114CED9DB1D2900A3EAFCAE5 /* TimerPreset.swift in Sources */,
+				7CA56539BB0C55C87139197F /* IngredientScaler.swift in Sources */,
+				EEAC4CFBAC039493EACAAD55 /* IngredientSubstitutions.swift in Sources */,
+				B49DDA54B9D1CBA567EBF138 /* CookingModeView.swift in Sources */,
+				597BFCF8DC426274F573939D /* MealPlannerView.swift in Sources */,
+				B2C3D4E5F60718293A4B5C6D /* KeyboardDismiss.swift in Sources */,
+				D4E5F60718293A4B5C6D7E8F /* RecipeHeroImage.swift in Sources */,
+				F60718293A4B5C6D7E8F901A /* DayActivity.swift in Sources */,
+				18293A4B5C6D7E8F901A2B3C /* StatsView.swift in Sources */,
+				60D9F353DA283EA438BA4D13 /* AppDelegate.swift in Sources */,
+				1B0A35F05B636DA46B5F1F50 /* SceneDelegate.swift in Sources */,
+				7367D6028A924118BB3E7B37 /* AchievementBanner.swift in Sources */,
+				17D7EB3D48D19741043025A7 /* EmptyStateView.swift in Sources */,
+				46F605EC20864F09C1CDBC00 /* IngredientChip.swift in Sources */,
+				A56C2D7E9574CDB4AD97F50D /* KitchenDockTabBar.swift in Sources */,
+				C6CAE93A8F119C94D9C97C9C /* RecipeCard.swift in Sources */,
+				EDD1B6AD55FD426D8DB4A8AF /* Achievement.swift in Sources */,
+				91F6212838399317AC918091 /* CulinaryTimer.swift in Sources */,
+				9CD2E8B07FC0275295876FA9 /* GroceryItem.swift in Sources */,
+				7B7394F13530BBB930FE673E /* Recipe.swift in Sources */,
+				F4F80FF56AA827F973386DB7 /* AppDataStore.swift in Sources */,
+				3DB1C3B9CB678C4147661B6C /* AppLink.swift in Sources */,
+				3F63A94E139D3824D55AF056 /* Feedback.swift in Sources */,
+				733058861514C2A6589EC635 /* KitchenBackground.swift in Sources */,
+				60FD7A800AE167D2D1DF914B /* ShakeEffect.swift in Sources */,
+				72D95571831E32FF18877914 /* KitchenViewModel.swift in Sources */,
+				93E18D3404CC4C1A659167F6 /* BadgesView.swift in Sources */,
+				BBFD45B3E6D6662377353C0C /* ChecklistView.swift in Sources */,
+				C74026E75FDE488BC545D312 /* ContentView.swift in Sources */,
+				7B1D74E56AE03F629FABFB36 /* KitchenView.swift in Sources */,
+				51A01B7D7A17B64192CB300C /* MainTabView.swift in Sources */,
+				9F8EE4923383B47DDC68E37A /* OnboardingView.swift in Sources */,
+				13CEBEF2FB616D98ED6BC17A /* RecipeDetailView.swift in Sources */,
+				C0927FE0B7484E46633B641A /* RecipesView.swift in Sources */,
+				50904071A8C1093BE7E39B2B /* SettingsView.swift in Sources */,
+				47297D3B0A15AB39329994CD /* TimerView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		1690BDD36CA9CE1B0491FB99 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 011CDCDFF47AC759807AA14E /* Pods-317GathrEaseMealCompanion.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = 317GathrEaseMealCompanion/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "GathrEase Meal Companion";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ant.g7th28sem34lc0mp2n10n;
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		2C035F0166CD2A7718F9199F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		54291B1B14B0C79C56B1AFBB /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = F04A6A6CABB9ED23DF960AF6 /* Pods-317GathrEaseMealCompanion.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = 317GathrEaseMealCompanion/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "GathrEase Meal Companion";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ant.g7th28sem34lc0mp2n10n;
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		6CB3FBEB3A7B5510B44D213C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2EF2E8B197026464EA4A12C6 /* Build configuration list for PBXProject "317GathrEaseMealCompanion" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6CB3FBEB3A7B5510B44D213C /* Debug */,
+				2C035F0166CD2A7718F9199F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B0F789819B93A8923C40E05C /* Build configuration list for PBXNativeTarget "317GathrEaseMealCompanion" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				54291B1B14B0C79C56B1AFBB /* Release */,
+				1690BDD36CA9CE1B0491FB99 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = F604391B7C49FF310149F292 /* Project object */;
+}
