@@ -14,6 +14,7 @@
 		18293A4B5C6D7E8F901A2B3C /* StatsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0718293A4B5C6D7E8F901A2B /* StatsView.swift */; };
 		1B0A35F05B636DA46B5F1F50 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = D15BB6321F909579D040E0AC /* SceneDelegate.swift */; };
 		2B5F5E36BD16B2AA10249D7C /* SeedNotes.md in Resources */ = {isa = PBXBuildFile; fileRef = E914D75583C3EC9EF108E1DC /* SeedNotes.md */; };
+		302698FF30378D2100693957 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 302698FE30378D2100693957 /* GoogleService-Info.plist */; };
 		37FB7A22BD8D79696BE6AC7A /* CookingHistoryEntry.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8DE97A937FB7A22BD8D7969 /* CookingHistoryEntry.swift */; };
 		3DB1C3B9CB678C4147661B6C /* AppLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37F9CDDD765A1D6BB87D8157 /* AppLink.swift */; };
 		3F63A94E139D3824D55AF056 /* Feedback.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1083476B1DCA1348132C1E69 /* Feedback.swift */; };
@@ -46,6 +47,25 @@
 		C0927FE0B7484E46633B641A /* RecipesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A8F7FA1AD5484C9E7F5AA10 /* RecipesView.swift */; };
 		C6CAE93A8F119C94D9C97C9C /* RecipeCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D50CF4FF118F7238013555A /* RecipeCard.swift */; };
 		C74026E75FDE488BC545D312 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C86D86E26877340C12150FB /* ContentView.swift */; };
+		C80201A1B2C3D4E5F6071829 /* AppsFlyerManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = C80101A1B2C3D4E5F6071829 /* AppsFlyerManager.swift */; };
+		C80202A1B2C3D4E5F6071829 /* ConfigManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = C80102A1B2C3D4E5F6071829 /* ConfigManager.swift */; };
+		C80203A1B2C3D4E5F6071829 /* LoadingManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = C80103A1B2C3D4E5F6071829 /* LoadingManager.swift */; };
+		C80204A1B2C3D4E5F6071829 /* LoadingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C80104A1B2C3D4E5F6071829 /* LoadingView.swift */; };
+		C80205A1B2C3D4E5F6071829 /* LoadingViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C80105A1B2C3D4E5F6071829 /* LoadingViewController.swift */; };
+		C80206A1B2C3D4E5F6071829 /* NetworkAvailability.swift in Sources */ = {isa = PBXBuildFile; fileRef = C80106A1B2C3D4E5F6071829 /* NetworkAvailability.swift */; };
+		C80207A1B2C3D4E5F6071829 /* NoInternetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C80107A1B2C3D4E5F6071829 /* NoInternetView.swift */; };
+		C80208A1B2C3D4E5F6071829 /* NotificationPermissionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = C80108A1B2C3D4E5F6071829 /* NotificationPermissionManager.swift */; };
+		C80209A1B2C3D4E5F6071829 /* NotificationPermissionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C80109A1B2C3D4E5F6071829 /* NotificationPermissionView.swift */; };
+		C8020AA1B2C3D4E5F6071829 /* NotificationPermissionViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C8010AA1B2C3D4E5F6071829 /* NotificationPermissionViewController.swift */; };
+		C8020BA1B2C3D4E5F6071829 /* PushNotificationURLRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = C8010BA1B2C3D4E5F6071829 /* PushNotificationURLRouter.swift */; };
+		C8020CA1B2C3D4E5F6071829 /* UserAgentBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = C8010CA1B2C3D4E5F6071829 /* UserAgentBuilder.swift */; };
+		C8020DA1B2C3D4E5F6071829 /* WebviewVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = C8010DA1B2C3D4E5F6071829 /* WebviewVC.swift */; };
+		C8020EA1B2C3D4E5F6071829 /* FirebaseMessaging in Frameworks */ = {isa = PBXBuildFile; productRef = C80403A1B2C3D4E5F6071829 /* FirebaseMessaging */; };
+		C8020FA1B2C3D4E5F6071829 /* AppsFlyerLib-Static in Frameworks */ = {isa = PBXBuildFile; productRef = C80404A1B2C3D4E5F6071829 /* AppsFlyerLib-Static */; };
+		C80210A1B2C3D4E5F6071829 /* NotificationServiceExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = C80111A1B2C3D4E5F6071829 /* NotificationServiceExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		C80211A1B2C3D4E5F6071829 /* NotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = C8010FA1B2C3D4E5F6071829 /* NotificationService.swift */; };
+		C80212A1B2C3D4E5F6071829 /* FirebaseMessaging in Frameworks */ = {isa = PBXBuildFile; productRef = C80405A1B2C3D4E5F6071829 /* FirebaseMessaging */; };
+		C80214A1B2C3D4E5F6071829 /* LoadingThemeColors.swift in Sources */ = {isa = PBXBuildFile; fileRef = C80112A1B2C3D4E5F6071829 /* LoadingThemeColors.swift */; };
 		D4E5F60718293A4B5C6D7E8F /* RecipeHeroImage.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3D4E5F60718293A4B5C6D7E /* RecipeHeroImage.swift */; };
 		EDD1B6AD55FD426D8DB4A8AF /* Achievement.swift in Sources */ = {isa = PBXBuildFile; fileRef = D28134C6E83285E2A8B62D77 /* Achievement.swift */; };
 		EEAC4CFBAC039493EACAAD55 /* IngredientSubstitutions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3183BA2FEEAC4CFBAC039493 /* IngredientSubstitutions.swift */; };
@@ -53,6 +73,30 @@
 		F60718293A4B5C6D7E8F901A /* DayActivity.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5F60718293A4B5C6D7E8F90 /* DayActivity.swift */; };
 		F8C02222C2CD861D72971630 /* bannerRecipe.png in Resources */ = {isa = PBXBuildFile; fileRef = 9BFC8E0D3ED9664ABCF97B74 /* bannerRecipe.png */; };
 /* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		C80304A1B2C3D4E5F6071829 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F604391B7C49FF310149F292 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C80306A1B2C3D4E5F6071829;
+			remoteInfo = NotificationServiceExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		C80303A1B2C3D4E5F6071829 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				C80210A1B2C3D4E5F6071829 /* NotificationServiceExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
 		011CDCDFF47AC759807AA14E /* Pods-317GathrEaseMealCompanion.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-317GathrEaseMealCompanion.debug.xcconfig"; path = "Target Support Files/Pods-317GathrEaseMealCompanion/Pods-317GathrEaseMealCompanion.debug.xcconfig"; sourceTree = "<group>"; };
@@ -70,6 +114,7 @@
 		1F987B9B9D7E451F8CA74661 /* bgKitchen.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = bgKitchen.png; sourceTree = "<group>"; };
 		229DA58F1B7926C1C47F2E91 /* RecipeDetailView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = RecipeDetailView.swift; sourceTree = "<group>"; };
 		2B4E5B2712EE9C0103183681 /* artChef.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = artChef.png; sourceTree = "<group>"; };
+		302698FE30378D2100693957 /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
 		3183BA2FEEAC4CFBAC039493 /* IngredientSubstitutions.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = IngredientSubstitutions.swift; sourceTree = "<group>"; };
 		3211F22E8981DFF313639DD8 /* TimerView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = TimerView.swift; sourceTree = "<group>"; };
 		345149BE7CA56539BB0C55C8 /* IngredientScaler.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = IngredientScaler.swift; sourceTree = "<group>"; };
@@ -94,6 +139,24 @@
 		BB35A735AD32E8E0F529EE2F /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		BDEED829597BFCF8DC426274 /* MealPlannerView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MealPlannerView.swift; sourceTree = "<group>"; };
 		C3D4E5F60718293A4B5C6D7E /* RecipeHeroImage.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = RecipeHeroImage.swift; sourceTree = "<group>"; };
+		C80101A1B2C3D4E5F6071829 /* AppsFlyerManager.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AppsFlyerManager.swift; sourceTree = "<group>"; };
+		C80102A1B2C3D4E5F6071829 /* ConfigManager.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ConfigManager.swift; sourceTree = "<group>"; };
+		C80103A1B2C3D4E5F6071829 /* LoadingManager.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = LoadingManager.swift; sourceTree = "<group>"; };
+		C80104A1B2C3D4E5F6071829 /* LoadingView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = LoadingView.swift; sourceTree = "<group>"; };
+		C80105A1B2C3D4E5F6071829 /* LoadingViewController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = LoadingViewController.swift; sourceTree = "<group>"; };
+		C80106A1B2C3D4E5F6071829 /* NetworkAvailability.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = NetworkAvailability.swift; sourceTree = "<group>"; };
+		C80107A1B2C3D4E5F6071829 /* NoInternetView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = NoInternetView.swift; sourceTree = "<group>"; };
+		C80108A1B2C3D4E5F6071829 /* NotificationPermissionManager.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = NotificationPermissionManager.swift; sourceTree = "<group>"; };
+		C80109A1B2C3D4E5F6071829 /* NotificationPermissionView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = NotificationPermissionView.swift; sourceTree = "<group>"; };
+		C8010AA1B2C3D4E5F6071829 /* NotificationPermissionViewController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = NotificationPermissionViewController.swift; sourceTree = "<group>"; };
+		C8010BA1B2C3D4E5F6071829 /* PushNotificationURLRouter.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PushNotificationURLRouter.swift; sourceTree = "<group>"; };
+		C8010CA1B2C3D4E5F6071829 /* UserAgentBuilder.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = UserAgentBuilder.swift; sourceTree = "<group>"; };
+		C8010DA1B2C3D4E5F6071829 /* WebviewVC.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WebviewVC.swift; sourceTree = "<group>"; };
+		C8010EA1B2C3D4E5F6071829 /* 317GathrEaseMealCompanion.entitlements */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.entitlements; path = 317GathrEaseMealCompanion.entitlements; sourceTree = "<group>"; };
+		C8010FA1B2C3D4E5F6071829 /* NotificationService.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = NotificationService.swift; sourceTree = "<group>"; };
+		C80110A1B2C3D4E5F6071829 /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		C80111A1B2C3D4E5F6071829 /* NotificationServiceExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = NotificationServiceExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		C80112A1B2C3D4E5F6071829 /* LoadingThemeColors.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = LoadingThemeColors.swift; sourceTree = "<group>"; };
 		D15BB6321F909579D040E0AC /* SceneDelegate.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
 		D28134C6E83285E2A8B62D77 /* Achievement.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Achievement.swift; sourceTree = "<group>"; };
 		D5C489C68F61E18EA03EBE57 /* IngredientChip.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = IngredientChip.swift; sourceTree = "<group>"; };
@@ -109,10 +172,20 @@
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
+		C80308A1B2C3D4E5F6071829 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C80212A1B2C3D4E5F6071829 /* FirebaseMessaging in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		CB316A4D3327D5CFC18164F8 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				C8020EA1B2C3D4E5F6071829 /* FirebaseMessaging in Frameworks */,
+				C8020FA1B2C3D4E5F6071829 /* AppsFlyerLib-Static in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -123,6 +196,7 @@
 			isa = PBXGroup;
 			children = (
 				6C46AA57604ED39B44BE5F81 /* 317GathrEaseMealCompanion.app */,
+				C80111A1B2C3D4E5F6071829 /* NotificationServiceExtension.appex */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -197,6 +271,8 @@
 			isa = PBXGroup;
 			children = (
 				438AEF35ABA883A99503AE5B /* App */,
+				C80301A1B2C3D4E5F6071829 /* Loading */,
+				C8010EA1B2C3D4E5F6071829 /* 317GathrEaseMealCompanion.entitlements */,
 				77EA6496E22D6DD6EBF1F696 /* Components */,
 				E2B78DB45B4511400953D9FB /* Models */,
 				88147850F68E3F64F7B0E110 /* Services */,
@@ -208,6 +284,7 @@
 				FB6B08A0D3EDEE9FA541A308 /* Base.lproj */,
 				351E227F05892CB6C1040F25 /* Assets.xcassets */,
 				95B4BF38340FA36326090717 /* Resources */,
+				302698FE30378D2100693957 /* GoogleService-Info.plist */,
 			);
 			path = 317GathrEaseMealCompanion;
 			sourceTree = "<group>";
@@ -240,6 +317,7 @@
 				18D7D3AA39806E615E690215 /* Frameworks */,
 				6F52A1B090F9C9F87BE2B221 /* 317GathrEaseMealCompanion */,
 				4206CDD4472465A810C4C71A /* Pods */,
+				C80302A1B2C3D4E5F6071829 /* NotificationServiceExtension */,
 			);
 			sourceTree = "<group>";
 		};
@@ -297,6 +375,36 @@
 			path = bgKitchen.imageset;
 			sourceTree = "<group>";
 		};
+		C80301A1B2C3D4E5F6071829 /* Loading */ = {
+			isa = PBXGroup;
+			children = (
+				C80101A1B2C3D4E5F6071829 /* AppsFlyerManager.swift */,
+				C80102A1B2C3D4E5F6071829 /* ConfigManager.swift */,
+				C80103A1B2C3D4E5F6071829 /* LoadingManager.swift */,
+				C80104A1B2C3D4E5F6071829 /* LoadingView.swift */,
+				C80105A1B2C3D4E5F6071829 /* LoadingViewController.swift */,
+				C80106A1B2C3D4E5F6071829 /* NetworkAvailability.swift */,
+				C80107A1B2C3D4E5F6071829 /* NoInternetView.swift */,
+				C80108A1B2C3D4E5F6071829 /* NotificationPermissionManager.swift */,
+				C80109A1B2C3D4E5F6071829 /* NotificationPermissionView.swift */,
+				C8010AA1B2C3D4E5F6071829 /* NotificationPermissionViewController.swift */,
+				C8010BA1B2C3D4E5F6071829 /* PushNotificationURLRouter.swift */,
+				C8010CA1B2C3D4E5F6071829 /* UserAgentBuilder.swift */,
+				C8010DA1B2C3D4E5F6071829 /* WebviewVC.swift */,
+				C80112A1B2C3D4E5F6071829 /* LoadingThemeColors.swift */,
+			);
+			path = Loading;
+			sourceTree = "<group>";
+		};
+		C80302A1B2C3D4E5F6071829 /* NotificationServiceExtension */ = {
+			isa = PBXGroup;
+			children = (
+				C8010FA1B2C3D4E5F6071829 /* NotificationService.swift */,
+				C80110A1B2C3D4E5F6071829 /* Info.plist */,
+			);
+			path = NotificationServiceExtension;
+			sourceTree = "<group>";
+		};
 		D51D107DCD756C7186EF6495 /* artChef.imageset */ = {
 			isa = PBXGroup;
 			children = (
@@ -339,15 +447,41 @@
 				9676163901F5BD9E7AFBF1FB /* Sources */,
 				CB316A4D3327D5CFC18164F8 /* Frameworks */,
 				AC2F1395681DFBF8A749FBC1 /* Resources */,
+				C80303A1B2C3D4E5F6071829 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C80305A1B2C3D4E5F6071829 /* PBXTargetDependency */,
+			);
+			name = 317GathrEaseMealCompanion;
+			packageProductDependencies = (
+				C80403A1B2C3D4E5F6071829 /* FirebaseMessaging */,
+				C80404A1B2C3D4E5F6071829 /* AppsFlyerLib-Static */,
+			);
+			productName = 317GathrEaseMealCompanion;
+			productReference = 6C46AA57604ED39B44BE5F81 /* 317GathrEaseMealCompanion.app */;
+			productType = "com.apple.product-type.application";
+		};
+		C80306A1B2C3D4E5F6071829 /* NotificationServiceExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C8030CA1B2C3D4E5F6071829 /* Build configuration list for PBXNativeTarget "NotificationServiceExtension" */;
+			buildPhases = (
+				C80307A1B2C3D4E5F6071829 /* Sources */,
+				C80308A1B2C3D4E5F6071829 /* Frameworks */,
+				C80309A1B2C3D4E5F6071829 /* Resources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
 			);
-			name = 317GathrEaseMealCompanion;
-			productName = 317GathrEaseMealCompanion;
-			productReference = 6C46AA57604ED39B44BE5F81 /* 317GathrEaseMealCompanion.app */;
-			productType = "com.apple.product-type.application";
+			name = NotificationServiceExtension;
+			packageProductDependencies = (
+				C80405A1B2C3D4E5F6071829 /* FirebaseMessaging */,
+			);
+			productName = NotificationServiceExtension;
+			productReference = C80111A1B2C3D4E5F6071829 /* NotificationServiceExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
 		};
 /* End PBXNativeTarget section */
 
@@ -368,11 +502,16 @@
 				Base,
 			);
 			mainGroup = 83560D764C205BC764EF589B;
+			packageReferences = (
+				C80401A1B2C3D4E5F6071829 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+				C80402A1B2C3D4E5F6071829 /* XCRemoteSwiftPackageReference "AppsFlyerFramework-Static" */,
+			);
 			productRefGroup = 12E9D69DA400AC08A12FF86B /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
 				A99A05526A966153B95B91AD /* 317GathrEaseMealCompanion */,
+				C80306A1B2C3D4E5F6071829 /* NotificationServiceExtension */,
 			);
 		};
 /* End PBXProject section */
@@ -383,12 +522,20 @@
 			buildActionMask = 2147483647;
 			files = (
 				9E205D2BA5E4D134F6613778 /* Assets.xcassets in Resources */,
+				302698FF30378D2100693957 /* GoogleService-Info.plist in Resources */,
 				69109BDDC12F85C793098AD0 /* LaunchScreen.storyboard in Resources */,
 				411FBD95445AF22420B73182 /* artChef.png in Resources */,
 				F8C02222C2CD861D72971630 /* bannerRecipe.png in Resources */,
 				4BA414EB144923E56A9F136A /* bannerTimer.png in Resources */,
 				4393B100C8C21F350DEBF95B /* bgKitchen.png in Resources */,
 				2B5F5E36BD16B2AA10249D7C /* SeedNotes.md in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C80309A1B2C3D4E5F6071829 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -462,10 +609,41 @@
 				C0927FE0B7484E46633B641A /* RecipesView.swift in Sources */,
 				50904071A8C1093BE7E39B2B /* SettingsView.swift in Sources */,
 				47297D3B0A15AB39329994CD /* TimerView.swift in Sources */,
+				C80201A1B2C3D4E5F6071829 /* AppsFlyerManager.swift in Sources */,
+				C80202A1B2C3D4E5F6071829 /* ConfigManager.swift in Sources */,
+				C80203A1B2C3D4E5F6071829 /* LoadingManager.swift in Sources */,
+				C80204A1B2C3D4E5F6071829 /* LoadingView.swift in Sources */,
+				C80205A1B2C3D4E5F6071829 /* LoadingViewController.swift in Sources */,
+				C80206A1B2C3D4E5F6071829 /* NetworkAvailability.swift in Sources */,
+				C80207A1B2C3D4E5F6071829 /* NoInternetView.swift in Sources */,
+				C80208A1B2C3D4E5F6071829 /* NotificationPermissionManager.swift in Sources */,
+				C80209A1B2C3D4E5F6071829 /* NotificationPermissionView.swift in Sources */,
+				C8020AA1B2C3D4E5F6071829 /* NotificationPermissionViewController.swift in Sources */,
+				C8020BA1B2C3D4E5F6071829 /* PushNotificationURLRouter.swift in Sources */,
+				C8020CA1B2C3D4E5F6071829 /* UserAgentBuilder.swift in Sources */,
+				C8020DA1B2C3D4E5F6071829 /* WebviewVC.swift in Sources */,
+				C80214A1B2C3D4E5F6071829 /* LoadingThemeColors.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C80307A1B2C3D4E5F6071829 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C80211A1B2C3D4E5F6071829 /* NotificationService.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		C80305A1B2C3D4E5F6071829 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = NotificationServiceExtension;
+			target = C80306A1B2C3D4E5F6071829 /* NotificationServiceExtension */;
+			targetProxy = C80304A1B2C3D4E5F6071829 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		1690BDD36CA9CE1B0491FB99 /* Debug */ = {
@@ -475,6 +653,7 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_ENTITLEMENTS = 317GathrEaseMealCompanion/317GathrEaseMealCompanion.entitlements;
 				CODE_SIGN_STYLE = Manual;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = "";
@@ -487,7 +666,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.1;
 				PRODUCT_BUNDLE_IDENTIFIER = com.ant.g7th28sem34lc0mp2n10n;
 				PROVISIONING_PROFILE_SPECIFIER = "";
 				SDKROOT = iphoneos;
@@ -564,6 +743,7 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_ENTITLEMENTS = 317GathrEaseMealCompanion/317GathrEaseMealCompanion.entitlements;
 				CODE_SIGN_STYLE = Manual;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = "";
@@ -576,7 +756,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.1;
 				PRODUCT_BUNDLE_IDENTIFIER = com.ant.g7th28sem34lc0mp2n10n;
 				PROVISIONING_PROFILE_SPECIFIER = "";
 				SDKROOT = iphoneos;
@@ -654,6 +834,69 @@
 			};
 			name = Debug;
 		};
+		C8030AA1B2C3D4E5F6071829 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = NotificationServiceExtension/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = NotificationServiceExtension;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ant.g7th28sem34lc0mp2n10n.NotificationServiceExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		C8030BA1B2C3D4E5F6071829 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = NotificationServiceExtension/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = NotificationServiceExtension;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ant.g7th28sem34lc0mp2n10n.NotificationServiceExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -675,7 +918,53 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
+		C8030CA1B2C3D4E5F6071829 /* Build configuration list for PBXNativeTarget "NotificationServiceExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C8030AA1B2C3D4E5F6071829 /* Debug */,
+				C8030BA1B2C3D4E5F6071829 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		C80401A1B2C3D4E5F6071829 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.16.0;
+			};
+		};
+		C80402A1B2C3D4E5F6071829 /* XCRemoteSwiftPackageReference "AppsFlyerFramework-Static" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/AppsFlyerSDK/AppsFlyerFramework-Static";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 6.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		C80403A1B2C3D4E5F6071829 /* FirebaseMessaging */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C80401A1B2C3D4E5F6071829 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseMessaging;
+		};
+		C80404A1B2C3D4E5F6071829 /* AppsFlyerLib-Static */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C80402A1B2C3D4E5F6071829 /* XCRemoteSwiftPackageReference "AppsFlyerFramework-Static" */;
+			productName = "AppsFlyerLib-Static";
+		};
+		C80405A1B2C3D4E5F6071829 /* FirebaseMessaging */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C80401A1B2C3D4E5F6071829 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseMessaging;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = F604391B7C49FF310149F292 /* Project object */;
 }
